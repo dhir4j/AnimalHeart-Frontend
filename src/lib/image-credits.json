@@ -1,0 +1,152 @@
+{
+ "heroDog": {
+  "src": "/images/heroDog.webp",
+  "alt": "A golden retriever puppy resting its paws on a porch rail",
+  "title": "Callie the golden retriever puppy",
+  "creator": "MichaelMcPhee",
+  "license": "CC BY 3.0",
+  "license_url": "https://creativecommons.org/licenses/by/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Callie_the_golden_retriever_puppy.jpg",
+  "modified": false
+ },
+ "heroGroom": {
+  "src": "/images/heroGroom.webp",
+  "alt": "A small black dog covered in suds in a green bath tub",
+  "title": "",
+  "creator": "rawpixel.com",
+  "license": "CC0 1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": "https://www.rawpixel.com/image/5947539/free-public-domain-cc0-photo",
+  "modified": false
+ },
+ "heroKitten": {
+  "src": "/images/heroKitten.webp",
+  "alt": "A black and white kitten playing with a flower on cobblestones",
+  "title": "A curious kitten (Pixabay)",
+  "creator": "Dimitri Houtteman",
+  "license": "CC0 1.0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "source": "https://commons.wikimedia.org/wiki/File:A_curious_kitten_(Pixabay).jpg",
+  "modified": false
+ },
+ "groomHero": {
+  "src": "/images/groomHero.webp",
+  "alt": "A freshly washed spaniel with damp curly ears",
+  "title": "Coker bath",
+  "creator": "Polibov",
+  "license": "CC0 1.0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "source": "https://commons.wikimedia.org/wiki/File:Coker_bath.jpg",
+  "modified": true
+ },
+ "groomFeature": {
+  "src": "/images/groomFeature.webp",
+  "alt": "A dog being gently shampooed in a bath",
+  "title": "Dog shower, animal photography",
+  "creator": "rawpixel.com",
+  "license": "CC0 1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": "https://www.rawpixel.com/image/6025967/photo-image-public-domain-person-dog",
+  "modified": false
+ },
+ "petDog": {
+  "src": "/images/petHuskyAdult.webp",
+  "alt": "An adult Siberian Husky with blue eyes standing in deep snow",
+  "title": "Photo-nic.co.uk nic 2017-03-19 (Unsplash zc4MEZMdXhc)",
+  "creator": "photo-nic.co.uk nic chiro",
+  "license": "CC0 1.0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "source": "https://commons.wikimedia.org/wiki/File:Photo-nic.co.uk_nic_2017-03-19_(Unsplash_zc4MEZMdXhc).jpg",
+  "modified": true
+ },
+ "petPuppy": {
+  "src": "/images/petLabBaby.webp",
+  "alt": "A tiny yellow Labrador puppy sitting with its tongue out",
+  "title": "Labrador retriever puppy MZ7 0052",
+  "creator": "Manokaran M",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Labrador_retriever_puppy_MZ7_0052.jpg",
+  "modified": true
+ },
+ "petCat": {
+  "src": "/images/petPersianAdult.webp",
+  "alt": "A long-haired adult Persian cat sitting on the grass among daffodils",
+  "title": "Stock-latinin (52749868962)",
+  "creator": "Reba Spike",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Stock-latinin_(52749868962).jpg",
+  "modified": true
+ },
+ "petKitten": {
+  "src": "/images/petBSHKitten.webp",
+  "alt": "A silver tabby British Shorthair kitten with blue-grey eyes",
+  "title": "BRI (3099326255)",
+  "creator": "Nickolas Titkov from Moscow, Russian Federation",
+  "license": "CC BY-SA 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:BRI_(3099326255).jpg",
+  "modified": true
+ },
+ "megaDog": {
+  "src": "/images/megaDog.webp",
+  "alt": "A fluffy ginger dog smiling outdoors",
+  "title": "Brown dog portrait",
+  "creator": "rawpixel.com",
+  "license": "CC0 1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": "https://www.rawpixel.com/image/6025712/brown-dog-portrait-free-public-domain-cc0-photo",
+  "modified": true
+ },
+ "megaCat": {
+  "src": "/images/megaCat.webp",
+  "alt": "A tabby cat looking up",
+  "title": "Cat in Efremov, Russia1",
+  "creator": "Юрий Д.К.",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Cat_in_Efremov,_Russia1.jpg",
+  "modified": true
+ },
+ "forDog": {
+  "src": "/images/forDog.webp",
+  "alt": "A black labrador with its tongue out by a lake",
+  "title": "Black dog portrait",
+  "creator": "rawpixel.com",
+  "license": "CC0 1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": "https://www.rawpixel.com/image/3283283/free-photo-image-dog-retriever-labrador-animal",
+  "modified": false
+ },
+ "forCat": {
+  "src": "/images/forCat.webp",
+  "alt": "A tabby cat stretching out on a blue cushion",
+  "title": "Pickle relaxing (6017358622)",
+  "creator": "benjgibbs",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Pickle_relaxing_(6017358622).jpg",
+  "modified": false
+ },
+ "delivery": {
+  "src": "/images/delivery.webp",
+  "alt": "A golden retriever lying contentedly in the grass",
+  "title": "Free Golden Retriever image",
+  "creator": "rawpixel.com",
+  "license": "CC0 1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": "https://www.rawpixel.com/image/5902108/photo-image-background-public-domain-dog",
+  "modified": false
+ },
+ "story": {
+  "src": "/images/story.webp",
+  "alt": "A spaniel sitting in a field at sunset",
+  "title": "Golden retriever puppy sitting dried",
+  "creator": "rawpixel.com",
+  "license": "CC0 1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": "https://www.rawpixel.com/image/3296615/free-photo-image-lion-dog-animal",
+  "modified": true
+ }
+}

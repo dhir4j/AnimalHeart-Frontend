@@ -1,0 +1,26 @@
+# dependencies
+node_modules/
+
+# Next.js build output
+.next/
+.next-*/
+out/
+*.tsbuildinfo
+next-env.d.ts
+
+# env files (secrets) — keep .env.example
+.env
+.env*.local
+
+# local tooling
+.omc/
+.playwright-mcp/
+.vercel/
+*.log
+.DS_Store
+
+# Cloudflare / OpenNext build output
+.open-next/
+.wrangler/
+.dev.vars
+cloudflare-env.d.ts
