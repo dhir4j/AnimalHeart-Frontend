@@ -3,7 +3,7 @@ import Image from "next/image";
 import { CUTOFF_LABEL, STORE } from "@/lib/shared";
 import { IMG } from "@/lib/images";
 import { api } from "@/lib/api";
-import { HeaderActions, MobileMenu, SearchBox } from "./HeaderClient";
+import { HeaderActions, MegaNavCloser, MobileMenu, SearchBox } from "./HeaderClient";
 import { ScrollFlag } from "./BottomNav";
 import { CashIcon, ChevronDownIcon, ScissorsIcon, TruckIcon, ShieldIcon } from "./Icons";
 
@@ -91,6 +91,7 @@ export async function Header() {
         </nav>
         <ScrollFlag />
         <nav className="mnav" aria-label="Shop">
+          <MegaNavCloser />
           <div className="wrap mnav__in">
             <div className="mnav__item">
               <Link href="/shop?pet=dog" className="mnav__a">Dog <ChevronDownIcon size={14} /></Link>

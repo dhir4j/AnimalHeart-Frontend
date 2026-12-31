@@ -191,3 +191,25 @@ export function MobileCartBar() {
     </Link>
   );
 }
+
+/** Desktop mega menu: a click on any link inside a Dog/Cat panel closes it. The panel opens on :hover /
+ *  :focus-within, so after a click it would stay open (cursor still over it, focus still on the link).
+ *  We blur the link and mark the item closed until the pointer leaves it. */
+export function MegaNavCloser() {
+  useEffect(() => {
+    const nav = document.querySelector<HTMLElement>(".mnav");
+    if (!nav) return;
+    const onClick = (e: MouseEvent) => {
+      const a = (e.target as HTMLElement).closest("a");
+      const item = a?.closest<HTMLElement>(".mnav__item");
+      if (!a || !item || !item.querySelector(".mnav__panel")) return;
+      item.dataset.closed = "1";
+      a.blur();
+      const reopen = () => { delete item.dataset.closed; item.removeEventListener("mouseleave", reopen); };
+      item.addEventListener("mouseleave", reopen);
+    };
+    nav.addEventListener("click", onClick);
+    return () => nav.removeEventListener("click", onClick);
+  }, []);
+  return null;
+}

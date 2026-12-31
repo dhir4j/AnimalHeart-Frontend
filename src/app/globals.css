@@ -178,6 +178,11 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
   opacity: 0; visibility: hidden; transform: translateY(-6px); transition: opacity .18s, transform .18s, visibility .18s;
 }
 .mnav__item:hover > .mnav__panel, .mnav__item:focus-within > .mnav__panel { opacity: 1; visibility: visible; transform: none; }
+.mnav__item[data-closed] > .mnav__panel { opacity: 0; visibility: hidden; transform: translateY(-6px); }
+.mnav__item[data-closed] > .mnav__a { border-bottom-color: transparent; }
+.mnav__item[data-closed]:hover > .mnav__a svg { transform: none; }
+/* never taller than the screen: scroll inside the panel, without scrolling the page behind it */
+.mnav__panel { max-height: calc(100vh - 150px); overflow-y: auto; overscroll-behavior: contain; }
 .mega { display: grid; grid-template-columns: 1fr 1fr 1fr 1.3fr; gap: 40px; padding: 32px var(--gutter) 36px; max-width: var(--wrap); margin: 0 auto; }
 .mega h4 { font-size: 12px; letter-spacing: .14em; text-transform: uppercase; color: var(--muted); font-weight: 600; margin-bottom: 14px; }
 .mega__list { display: flex; flex-direction: column; gap: 2px; }
