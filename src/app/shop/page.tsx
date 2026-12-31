@@ -38,6 +38,16 @@ export default async function Shop({ searchParams }: { searchParams: Promise<Sho
   if (sp.brand) chips.push({ label: sp.brand, href: href(sp, { brand: undefined }) });
   if (sp.max) chips.push({ label: `Under ₹${sp.max}`, href: href(sp, { max: undefined }) });
 
+  // Long brand list: show the biggest few (plus the selected one), the rest behind "Show all".
+  const TOP_BRANDS = 8;
+  const topBrands = brands.filter((b, i) => i < TOP_BRANDS || b.brand === sp.brand);
+  const moreBrands = brands.filter((b) => !topBrands.includes(b));
+  const brandLink = (b: (typeof brands)[number]) => (
+    <Link key={b.brand} href={href(sp, { brand: b.brand })} className={sp.brand === b.brand ? "is-on" : ""}>
+      <span>{b.brand}</span><small>{b.count}</small>
+    </Link>
+  );
+
   const filters = (
     <aside className="filters" aria-label="Filters">
       <div>
@@ -72,12 +82,14 @@ export default async function Shop({ searchParams }: { searchParams: Promise<Sho
         <h3>Brand</h3>
         <div className="filters__list">
           <Link href={href(sp, { brand: undefined })} className={!sp.brand ? "is-on" : ""}>All brands</Link>
-          {brands.map((b) => (
-            <Link key={b.brand} href={href(sp, { brand: b.brand })} className={sp.brand === b.brand ? "is-on" : ""}>
-              <span>{b.brand}</span><small>{b.count}</small>
-            </Link>
-          ))}
+          {topBrands.map(brandLink)}
         </div>
+        {moreBrands.length > 0 && (
+          <details className="filters__more">
+            <summary>Show all {brands.length} brands</summary>
+            <div className="filters__list">{moreBrands.map(brandLink)}</div>
+          </details>
+        )}
       </div>
     </aside>
   );
@@ -94,7 +106,8 @@ export default async function Shop({ searchParams }: { searchParams: Promise<Sho
       <div className="wrap shop">
         <div className="hide-md-down">{filters}</div>
         <div>
-          <details className="filters__mob">
+          {/* keyed by the query so it remounts (closed) after picking a filter */}
+          <details className="filters__mob" key={href(sp, {}) + (sp.page ?? "")}>
             <summary className="btn btn--outline btn--sm"><FilterIcon size={16} /> Filters {chips.length ? `(${chips.length})` : ""}</summary>
             {filters}
           </details>

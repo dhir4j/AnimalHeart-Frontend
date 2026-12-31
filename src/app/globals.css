@@ -435,7 +435,12 @@ button.packpill:hover { border-color: var(--ink); }
 
 /* ---------- Shop ---------- */
 .shop { display: grid; grid-template-columns: 250px 1fr; gap: 40px; padding-block: 28px 80px; align-items: start; }
-.filters { display: flex; flex-direction: column; gap: 26px; position: sticky; top: 150px; max-height: calc(100vh - 170px); overflow-y: auto; overflow-x: hidden; padding: 0 8px 0 10px; margin-left: -10px; scrollbar-width: thin; }
+.filters { display: flex; flex-direction: column; gap: 26px; padding: 0 8px 0 10px; margin-left: -10px; }
+.filters__more { margin-top: 4px; }
+.filters__more summary { list-style: none; cursor: pointer; padding: 7px 0; font-size: 14px; font-weight: 600; color: var(--forest); }
+.filters__more summary::-webkit-details-marker { display: none; }
+.filters__more summary::after { content: " +"; }
+.filters__more[open] summary { display: none; }
 .filters h3 { font-size: 12px; letter-spacing: .14em; text-transform: uppercase; color: var(--muted); font-weight: 600; margin-bottom: 10px; }
 .filters__list { display: flex; flex-direction: column; }
 .filters__list a { display: flex; justify-content: space-between; align-items: center; padding: 7px 10px; margin: 0 -10px; border-radius: 8px; font-size: 14.5px; color: var(--ink-2); }
